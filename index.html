@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Você Não Está Sozinha - Comunidade</title>
+  <meta name="description" content="Informações e recursos para erradicar a violência contra mulheres">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <button id="quickExit" class="quick-exit-btn" aria-label="Saída rápida">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+    Sair Rápido
+  </button>
+
+  
+  <section class="hero">
+    <div class="container">
+      <div class="hero-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </div>
+      
+      <h1 class="hero-title">Você Não Está Sozinha</h1>
+
+      <p>📖Site informativo</p>
+      
+      <p class="hero-subtitle">
+        Toda mulher tem direito à liberdade, respeito e segurança. Se você está sofrendo violência, há ajuda disponível — e formas seguras de pedir socorro. 
+      </p>
+
+      <div class="emergency-numbers">
+        <div class="emergency-card">
+          <p class="emergency-number">190</p>
+          <p class="emergency-label">Polícia Militar</p>
+        </div>
+        <div class="emergency-card">
+          <p class="emergency-number">180</p>
+          <p class="emergency-label">Central de Atendimento à Mulher</p>
+        </div>
+        <div class="emergency-card">
+          <p class="emergency-number">192</p>
+          <p class="emergency-label">SAMU</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Sinais Silenciosos para Pedir Ajuda</h2>
+      <p class="section-description">Gestos discretos que podem salvar vidas</p>
+      
+      <div class="signals-grid">
+        
+        <div class="signal-card">
+          <div class="signal-header">
+            <svg class="signal-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <h3 class="signal-title">Sinal de Mão Silencioso</h3>
+          </div>
+          <p class="signal-description">Criado durante a pandemia, este gesto se tornou mundialmente reconhecido</p>
+          
+          <div class="signal-demo">
+            <div class="signal-step active" data-step="1">
+              <div class="step-emoji">🖐️</div>
+              <h4 class="step-label">Passo 1: Palma aberta</h4>
+              <p class="step-description">Mostre a palma da mão</p>
+            </div>
+            <div class="signal-step" data-step="2">
+              <div class="step-emoji">👍</div>
+              <h4 class="step-label">Passo 2: Dobre o polegar</h4>
+              <p class="step-description">Dobre o polegar sobre a palma</p>
+            </div>
+            <div class="signal-step" data-step="3">
+              <div class="step-emoji">✊</div>
+              <h4 class="step-label">Passo 3: Feche os dedos</h4>
+              <p class="step-description">Feche os outros dedos sobre o polegar</p>
+            </div>
+          </div>
+
+          <div class="step-indicators">
+            <button class="indicator active" data-signal="hand" data-step="1">1</button>
+            <button class="indicator" data-signal="hand" data-step="2">2</button>
+            <button class="indicator" data-signal="hand" data-step="3">3</button>
+          </div>
+
+          <div class="signal-instructions">
+            <h4>Como fazer:</h4>
+            <ol>
+              <li>Mostre a palma da mão</li>
+              <li>Dobre o polegar sobre a palma</li>
+              <li>Feche os outros dedos sobre o polegar</li>
+            </ol>
+            <div class="signal-meaning">
+              <p><strong>Este gesto significa:</strong> "Estou em perigo, preciso de ajuda"</p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="signal-card">
+          <div class="signal-header">
+            <svg class="signal-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <h3 class="signal-title">Contato Visual de Socorro</h3>
+          </div>
+          <p class="signal-description">Sinal discreto usando apenas os olhos e expressões faciais</p>
+          
+          <div class="signal-demo">
+            <div class="signal-step active" data-step="1">
+              <div class="step-emoji">👀</div>
+              <h4 class="step-label">Passo 1: Contato visual</h4>
+              <p class="step-description">Mantenha contato visual prolongado</p>
+            </div>
+            <div class="signal-step" data-step="2">
+              <div class="step-emoji">😑</div>
+              <h4 class="step-label">Passo 2: Pisque 3 vezes</h4>
+              <p class="step-description">Pisque três vezes rapidamente</p>
+            </div>
+            <div class="signal-step" data-step="3">
+              <div class="step-emoji">👁️</div>
+              <h4 class="step-label">Passo 3: Direcione o olhar</h4>
+              <p class="step-description">Olhe para a saída ou para o agressor</p>
+            </div>
+          </div>
+
+          <div class="step-indicators">
+            <button class="indicator active" data-signal="eye" data-step="1">1</button>
+            <button class="indicator" data-signal="eye" data-step="2">2</button>
+            <button class="indicator" data-signal="eye" data-step="3">3</button>
+          </div>
+
+          <div class="signal-instructions">
+            <h4>Como fazer:</h4>
+            <ol>
+              <li>Mantenha contato visual prolongado</li>
+              <li>Pisque três vezes rapidamente</li>
+              <li>Olhe para a saída ou para o agressor</li>
+            </ol>
+            <div class="signal-meaning">
+              <p><strong>Este sinal significa:</strong> "Estou em perigo, observe a situação"</p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="signal-card">
+          <div class="signal-header">
+            <svg class="signal-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <h3 class="signal-title">Sinal com Celular</h3>
+          </div>
+          <p class="signal-description">Gesto discreto usando o celular para pedir ajuda</p>
+          
+          <div class="signal-demo">
+            <div class="signal-step active" data-step="1">
+              <div class="step-emoji">📱</div>
+              <h4 class="step-label">Passo 1: Celular vertical</h4>
+              <p class="step-description">Segure o celular na vertical</p>
+            </div>
+            <div class="signal-step" data-step="2">
+              <div class="step-emoji">📲</div>
+              <h4 class="step-label">Passo 2: Tela para fora</h4>
+              <p class="step-description">Vire a tela para fora</p>
+            </div>
+            <div class="signal-step" data-step="3">
+              <div class="step-emoji">📳</div>
+              <h4 class="step-label">Passo 3: Balance 3 vezes</h4>
+              <p class="step-description">Balance levemente 3 vezes</p>
+            </div>
+          </div>
+
+          <div class="step-indicators">
+            <button class="indicator active" data-signal="phone" data-step="1">1</button>
+            <button class="indicator" data-signal="phone" data-step="2">2</button>
+            <button class="indicator" data-signal="phone" data-step="3">3</button>
+          </div>
+
+          <div class="signal-instructions">
+            <h4>Como fazer:</h4>
+            <ol>
+              <li>Segure o celular na vertical</li>
+              <li>Vire a tela para fora</li>
+              <li>Balance levemente 3 vezes</li>
+            </ol>
+            <div class="signal-meaning">
+              <p><strong>Este sinal significa:</strong> "Preciso que alguém ligue para a polícia"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="info-card">
+        <h3 class="info-title">Onde usar estes sinais?</h3>
+        <p class="info-subtitle">Situações em que os sinais podem ser usados discretamente</p>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-number">1</span>
+            <div>
+              <p class="info-item-title">Chamadas de vídeo</p>
+              <p class="info-item-desc">Zoom, WhatsApp, FaceTime, etc.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-number">2</span>
+            <div>
+              <p class="info-item-title">Locais públicos</p>
+              <p class="info-item-desc">Mercado, farmácia, transporte público</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-number">3</span>
+            <div>
+              <p class="info-item-title">Janelas e varandas</p>
+              <p class="info-item-desc">Para vizinhos e pessoas na rua</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-number">4</span>
+            <div>
+              <p class="info-item-title">Encontros presenciais</p>
+              <p class="info-item-desc">Com amigos, familiares ou conhecidos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="alert-box">
+        <h3 class="alert-title">Importante para quem observa:</h3>
+        <ul class="alert-list">
+          <li>Se você perceber alguém fazendo esses sinais, não ignore. Pergunte discretamente se está tudo bem.</li>
+          <li>Se a pessoa confirmar que precisa de ajuda, ligue 190 (Polícia Militar) imediatamente.</li>
+          <li>Não confronte o agressor diretamente. Sua segurança e a da vítima são prioridade.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Palavras e Frases-Código</h2>
+      <p class="section-description">Frases que podem ser usadas para pedir ajuda discretamente sem levantar suspeitas</p>
+      
+      <div class="codes-grid">
+        <div class="code-card">
+          <div class="code-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </div>
+          <h3 class="code-title">Em uma farmácia ou loja</h3>
+          <div class="code-phrase">"Preciso de uma máscara roxa"</div>
+          <p class="code-meaning">Peça ajuda — o atendente deve acionar a polícia</p>
+        </div>
+
+        <div class="code-card">
+          <div class="code-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <h3 class="code-title">Em ligação para amiga</h3>
+          <div class="code-phrase">"Você ainda tem aquela receita de bolo?"</div>
+          <p class="code-meaning">Estou em perigo, me ajude discretamente</p>
+        </div>
+
+        <div class="code-card">
+          <div class="code-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h3 class="code-title">Em mensagem de texto</h3>
+          <div class="code-phrase">"Como está o cachorro?"</div>
+          <p class="code-meaning">Estou com o agressor, não posso falar abertamente</p>
+        </div>
+
+        <div class="code-card">
+          <div class="code-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3 class="code-title">Em casa, ao telefone</h3>
+          <div class="code-phrase">"Quero pedir uma pizza"</div>
+          <p class="code-meaning">Frase usada para acionar a polícia sem alertar o agressor</p>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <div class="tip-icon">💡</div>
+        <div>
+          <h3 class="tip-title">Dica Importante</h3>
+          <p class="tip-text">Você pode criar suas próprias frases-código com pessoas de confiança. O importante é que ambas as partes saibam o significado e possam agir rapidamente quando necessário.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Mensagens de Apoio</h2>
+      <p class="section-description">Lembre-se sempre</p>
+      
+      <div class="messages-grid">
+        <div class="message-card">
+          <div class="message-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </div>
+          <p class="message-text">Você não está sozinha.</p>
+        </div>
+        
+        <div class="message-card">
+          <div class="message-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <p class="message-text">Pedir ajuda é um ato de coragem, não de fraqueza.</p>
+        </div>
+        
+        <div class="message-card">
+          <div class="message-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <p class="message-text">Respeito e segurança são direitos, não privilégios.</p>
+        </div>
+        
+        <div class="message-card">
+          <div class="message-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <p class="message-text">A violência contra a mulher é crime. Denuncie.</p>
+        </div>
+      </div>
+
+      <div class="ods-card">
+        <h3 class="ods-title">ODS 5 - Igualdade de Gênero</h3>
+        <p class="ods-text">Este site faz parte do compromisso com o Objetivo de Desenvolvimento Sustentável 5 da ONU: alcançar a igualdade de gênero e empoderar todas as mulheres e meninas, eliminando todas as formas de violência.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <p>Você Não Está Sozinha - ODS 5</p>
+        </div>
+        
+        <div class="footer-emergency">
+          <p>Em caso de emergência, ligue <strong>180</strong> ou <strong>190</strong></p>
+          <p class="footer-note">Atendimento gratuito e confidencial 24 horas</p>
+          <p>Este site foi criado para informar e apoiar a comunidade local no combate à violência contra mulheres. Compartilhe estas informações e ajude a salvar vidas.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
